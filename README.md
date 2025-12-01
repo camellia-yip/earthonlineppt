@@ -1,20 +1,40 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Earth Online - Pixel PPT
 
-# Run and deploy your AI Studio app
+A gamified presentation concept exploring life as an RPG game ("Earth Online"), featuring pixel art aesthetics and interactive elements.
 
-This contains everything you need to run your app locally.
+## Project Overview
 
-View your app in AI Studio: https://ai.studio/apps/drive/1MXn6FChZ9uFy8ETtHJnYHUSZ6RkmfuQR
+This project reimagines a presentation as an interactive pixel-art experience. It uses a retro game interface to tell a story about finding meaning in modern life through the lens of "Earth Online" - treating life as an open-world RPG.
+
+### Key Features
+- **Pixel Art Style**: Retro gaming aesthetic with CRT scanline effects.
+- **Interactive Slides**: Navigable presentation with keyboard controls.
+- **Multimedia Integration**: Supports images and video backgrounds seamlessly integrated into the pixel art frames.
+- **Responsive Design**: Adapts to different screen sizes.
 
 ## Run Locally
 
 **Prerequisites:**  Node.js
 
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Deployment
+
+To build for production:
+```bash
+npm run build
+```
+The output will be in the `dist` directory.
+
+## Credits
+
+Created by Camellia Yip.
+Based on the concept of "Earth Online" and "Seagull Literature".
